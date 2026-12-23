@@ -2,7 +2,15 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Turn a script and real visual assets into a slide deck. Render each slide as a complete image, inspect the details, then assemble a PowerPoint file with slide numbers and speaker notes. Need text boxes and shapes you can edit later? Use the approved images as references for a second pass.
+**`ppt-image-deck`** is a new image-generation-based way to craft sleek, visually cohesive PPT decks effortlessly. Write a slide-by-slide script, drop in real charts and photos, render each slide end-to-end, verify every detail at zoom, and assemble a PowerPoint file with slide numbers and speaker notes. Need native text boxes and shapes you can edit later? Dispatch parallel subagents (one per slide) to reconstruct the approved renders pixel-for-pixel in PowerPoint.
+
+## Showcase
+
+Both slides below were rendered end-to-end with `ppt-image-deck` from real data charts and a short storyboard prompt—consistent typography, spacing, and visual hierarchy across languages with zero manual layout fiddling:
+
+| English | 简体中文 |
+|---|---|
+| ![English slide showcase](docs/showcase_en.jpg) | ![Chinese slide showcase](docs/showcase_zh.jpg) |
 
 ```text
 Script + @assets → Cover proof → Full-slide image rendering
@@ -15,8 +23,6 @@ Script + @assets → Cover proof → Full-slide image rendering
                                          ↓
                          Compare and refine → Editable PPTX
 ```
-
-**中文简介**　先写逐页文案，裁好真实素材，再用封面确定整套风格。逐页放大核对文字、图表和人像，必要时把原图贴回。默认交付带页码和演讲者备注的图片版 PowerPoint 和 PDF。需要改字、改图表时，可以让多个助手各自重建一页，逐页叠图核对后再合成可编辑版。
 
 ## Install
 
